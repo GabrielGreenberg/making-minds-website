@@ -238,6 +238,10 @@
         '<a class="nx-main" href="#' + x.id + '"><span class="mono nx-date">' + esc(x.d) + '</span> ' + mainHtml + '</a>' +
         (detailHtml ? '<div class="nx-detail">' + detailHtml + '</div>' : '') + '</div></div>';
     }
+    function examLine(label, x) {
+      var sub = x.where === 'in class' ? 'in class, ' + timeRange(x.start, x.end) : timeRange(x.start, x.end) + ' · ' + x.where;
+      return line(label, x, esc(x.title) + ' <span class="dim">· ' + esc(sub) + '</span>', esc(x.note || '') + examLinks(x));
+    }
     var html = '';
     if (!next && !due) {
       html = '<div class="nx-done">' + esc(c.term) + ' · the quarter is over — thanks for a great course.</div>';
@@ -246,8 +250,7 @@
         var isExam = next.type === 'exam', isToday = next.date === today;
         var label = isExam ? (isToday ? 'Today' : 'Next up') : (isToday ? 'Today’s class' : 'Next class');
         if (isExam) {
-          var sub = next.where === 'in class' ? 'in class, ' + timeRange(next.start, next.end) : timeRange(next.start, next.end) + ' · ' + next.where;
-          html += line(label, next, esc(next.title) + ' <span class="dim">· ' + esc(sub) + '</span>', esc(next.note || '') + examLinks(next));
+          html += examLine(label, next);
         } else {
           // the readings as two columns, like the syllabus table: course-book chapters | outside readings
           var rd = next.read || [];
@@ -260,6 +263,10 @@
         }
       }
       if (due) html += line('Next due', due, 'HW' + due.n + ' due <span class="dim">· ' + esc(c.homework.dueLabel) + '</span>', '');
+      // An exam with `pin: true` stays in the box until it ends (once it is the next class, the line above shows it instead).
+      data.schedule.forEach(function (x) {
+        if (x.type === 'exam' && x.pin && x !== next && x.endAt > now) html += examLine('Exam', x);
+      });
     }
     box.innerHTML = html;
     box.hidden = false;

@@ -1307,7 +1307,8 @@
       "start": "15:00",
       "end": "18:00",
       "where": "Public Affairs 1222",
-      "note": "Registrar's exam slot."
+      "note": "Registrar's exam slot.",
+      "pin": true
     }
   ],
   "resources": {
