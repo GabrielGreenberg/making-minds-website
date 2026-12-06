@@ -82,6 +82,12 @@
         "title": "Tuesday’s class (12/1) is on Zoom.",
         "text": "Because of the storm, class is on Zoom for Tuesday, at the normal time 12:30–1:45pm.<br><a class=\"zoom\" href=\"https://ucla.zoom.us/my/gjgreenberg\" target=\"_blank\" rel=\"noopener\">Join on Zoom: ucla.zoom.us/my/gjgreenberg</a>",
         "until": "2026-12-01T13:45"
+      },
+      {
+        "date": "12/5",
+        "title": "Final exam Wednesday",
+        "text": "The final exam is Wed 12/9, 3:00–6:00pm, in Public Affairs 1222.<br>Here is <a href=\"files/final-prep-12.9.26.pdf\">a study guide (PDF)</a> for preparing for the exam.<br>Bring your own pencil, pen, and eraser. (We’ll supply paper.) No notes.",
+        "until": "2026-12-09T18:00"
       }
     ],
     "lecture": {
@@ -1308,7 +1314,13 @@
       "end": "18:00",
       "where": "Public Affairs 1222",
       "note": "Registrar's exam slot.",
-      "pin": true
+      "pin": true,
+      "links": [
+        {
+          "url": "files/final-prep-12.9.26.pdf",
+          "text": "Final exam prep sheet (PDF)"
+        }
+      ]
     }
   ],
   "resources": {
