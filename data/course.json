@@ -12,8 +12,8 @@
       "title": "Professor",
       "officeHours": "Tue 2–3pm, Dodd 331",
       "officeHoursNote": {
-        "text": "This week only: Wed 11/4, 3–4pm, Dodd 331 (no Tuesday hours)",
-        "until": "2026-11-04"
+        "text": "Finals week, on Zoom (ucla.zoom.us/my/gjgreenberg): Mon 12/7, 6–7pm, and Tue 12/8, 3–4pm. No hours in Dodd 331 this week.",
+        "until": "2026-12-08"
       },
       "email": "ggreenberg@humnet.ucla.edu"
     },
@@ -21,8 +21,8 @@
       "name": "Paul Talma",
       "officeHours": "Thu 1:50–3:50pm, Bunche 1265",
       "officeHoursNote": {
-        "text": "This week only: Wed 11/4, 11am–12:30pm, Dodd 300C (no Thursday hours)",
-        "until": "2026-11-05"
+        "text": "Finals week: extra hours Mon 12/7, 4–6pm on Zoom (link in his Bruin Learn announcement)",
+        "until": "2026-12-07"
       },
       "email": "ptalma@humnet.ucla.edu"
     },
@@ -88,6 +88,12 @@
         "title": "Final exam Wednesday",
         "text": "The final exam is Wed 12/9, 3:00–6:00pm, in Public Affairs 1222.<br>Here is <a href=\"files/final-prep-12.9.26.pdf\">a study guide (PDF)</a> for preparing for the exam.<br>Bring your own pencil, pen, and eraser. (We’ll supply paper.) No notes.",
         "until": "2026-12-09T18:00"
+      },
+      {
+        "date": "12/7",
+        "title": "Extra office hours before the final, on Zoom",
+        "text": "<b>Prof. Greenberg:</b> Mon 12/7, 6–7pm, and Tue 12/8, 3–4pm, both on Zoom.<br><b>Paul Talma:</b> Mon 12/7, 4–6pm, on Zoom (link in his Bruin Learn announcement).<br><a class=\"zoom\" href=\"https://ucla.zoom.us/my/gjgreenberg\" target=\"_blank\" rel=\"noopener\">Prof. Greenberg’s Zoom: ucla.zoom.us/my/gjgreenberg</a>",
+        "until": "2026-12-08T16:00"
       }
     ],
     "lecture": {
